@@ -1,0 +1,6 @@
+{
+  "stylelint.stylelintPath": "./node_modules/stylelint",
+  "stylelint.validate": [
+    "html"
+  ]
+}
